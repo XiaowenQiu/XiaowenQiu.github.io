@@ -180,6 +180,21 @@ span.highlight {
   cursor: default;
 }
 
+.wire-demo {
+  margin: 0;
+}
+
+.wire-demo img {
+  height: auto;
+}
+
+.wire-demo figcaption {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
 .publications-header {
   margin-bottom: 12px;
 }

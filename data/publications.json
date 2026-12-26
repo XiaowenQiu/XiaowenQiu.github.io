@@ -3,6 +3,44 @@
   "checked_on": "2026-10-12",
   "papers": [
     {
+      "id": "prime",
+      "title": "PRIME: Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+      "authors": [
+        "Xiaowen Qiu*",
+        "Qinhong Zhou*",
+        "Diyi Hu",
+        "Keyue Jiang",
+        "Zeyuan Yang",
+        "Yuncong Yang",
+        "Jiaben Chen",
+        "Hongxin Zhang",
+        "Chunru Lin",
+        "Aneesh Sathe",
+        "Yian Wang",
+        "Sunli Chen",
+        "David Held",
+        "Jiajun Wu",
+        "Thomas L. Griffiths",
+        "Yejin Choi",
+        "Wojciech Matusik",
+        "Joshua B. Tenenbaum",
+        "Hanqing Zeng",
+        "Chuang Gan"
+      ],
+      "venue": "arXiv, 2026",
+      "year": 2026,
+      "paper": "https://arxiv.org/abs/2612.33800",
+      "project": "https://umass-embodied-agi.github.io/PRIME/",
+      "code": "https://github.com/UMass-Embodied-AGI/PRIME",
+      "image": "images/publications/prime.gif",
+      "image_source": "https://umass-embodied-agi.github.io/PRIME/static/videos/overview.mp4",
+      "summary": "PRIME uses reinforcement learning in simulation to teach vision-language models to write and revise robot control code without demonstrations.",
+      "sources": [
+        "https://arxiv.org/abs/2612.33800",
+        "https://umass-embodied-agi.github.io/PRIME/"
+      ]
+    },
+    {
       "id": "gen2dex",
       "title": "Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations",
       "authors": [
